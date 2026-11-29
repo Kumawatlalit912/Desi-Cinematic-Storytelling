@@ -1,0 +1,170 @@
+{
+  "project": {
+    "title": "The Last Ticket",
+    "mode": "PLAN",
+    "duration_s": 45,
+    "aspect": "9:16",
+    "fps": 24,
+    "dialogue": false,
+    "budget_credits": null,
+    "spent_credits": 0,
+    "assumptions": []
+  },
+  "characters": [],
+  "locations": [],
+  "props": [],
+  "shots": [
+    {
+      "id": "S01",
+      "in_s": 0,
+      "out_s": 2,
+      "status": "PLANNED",
+      "qc": "UNREVIEWED"
+    },
+    {
+      "id": "S02",
+      "in_s": 2,
+      "out_s": 5,
+      "status": "PLANNED",
+      "qc": "UNREVIEWED"
+    },
+    {
+      "id": "S03",
+      "in_s": 5,
+      "out_s": 7,
+      "status": "PLANNED",
+      "qc": "UNREVIEWED"
+    },
+    {
+      "id": "S04",
+      "in_s": 7,
+      "out_s": 9,
+      "status": "PLANNED",
+      "qc": "UNREVIEWED"
+    },
+    {
+      "id": "S05",
+      "in_s": 9,
+      "out_s": 12,
+      "status": "PLANNED",
+      "qc": "UNREVIEWED"
+    },
+    {
+      "id": "S06",
+      "in_s": 12,
+      "out_s": 14,
+      "status": "PLANNED",
+      "qc": "UNREVIEWED"
+    },
+    {
+      "id": "S07",
+      "in_s": 14,
+      "out_s": 17,
+      "status": "PLANNED",
+      "qc": "UNREVIEWED"
+    },
+    {
+      "id": "S08",
+      "in_s": 17,
+      "out_s": 20,
+      "status": "PLANNED",
+      "qc": "UNREVIEWED"
+    },
+    {
+      "id": "S09",
+      "in_s": 20,
+      "out_s": 22,
+      "status": "PLANNED",
+      "qc": "UNREVIEWED"
+    },
+    {
+      "id": "S10",
+      "in_s": 22,
+      "out_s": 25,
+      "status": "PLANNED",
+      "qc": "UNREVIEWED"
+    },
+    {
+      "id": "S11",
+      "in_s": 25,
+      "out_s": 27,
+      "status": "PLANNED",
+      "qc": "UNREVIEWED"
+    },
+    {
+      "id": "S12",
+      "in_s": 27,
+      "out_s": 30,
+      "status": "PLANNED",
+      "qc": "UNREVIEWED"
+    },
+    {
+      "id": "S13",
+      "in_s": 30,
+      "out_s": 33,
+      "status": "PLANNED",
+      "qc": "UNREVIEWED"
+    },
+    {
+      "id": "S14",
+      "in_s": 33,
+      "out_s": 36,
+      "status": "PLANNED",
+      "qc": "UNREVIEWED"
+    },
+    {
+      "id": "S15",
+      "in_s": 36,
+      "out_s": 39,
+      "status": "PLANNED",
+      "qc": "UNREVIEWED"
+    },
+    {
+      "id": "S16",
+      "in_s": 39,
+      "out_s": 42,
+      "status": "PLANNED",
+      "qc": "UNREVIEWED"
+    },
+    {
+      "id": "S17",
+      "in_s": 42,
+      "out_s": 45,
+      "status": "PLANNED",
+      "qc": "UNREVIEWED"
+    }
+  ],
+  "generation_log": [],
+  "audio_tracks": [],
+  "deliverables": [],
+  "shot_example_schema": {
+    "id": "S01",
+    "in_s": 0,
+    "out_s": 2,
+    "scene": "SC01",
+    "characters": [],
+    "location_id": "",
+    "prop_ids": [],
+    "framing": "",
+    "angle": "",
+    "lens_intent": "",
+    "camera_move": "",
+    "action": "",
+    "expression": "",
+    "lighting": "",
+    "continuity_in": "",
+    "continuity_out": "",
+    "reference_ids": [],
+    "image_prompt": "",
+    "video_prompt": "",
+    "generation_duration_s": 4,
+    "source_in_s": null,
+    "source_out_s": null,
+    "selected_asset_id": null,
+    "transition": "cut",
+    "sound": "",
+    "fallback": "",
+    "status": "PLANNED",
+    "qc": "UNREVIEWED"
+  }
+}
