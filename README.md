@@ -1,1 +1,7 @@
-# Desi-Cinematic-Storytelling
+# Desi Cinematic Storytelling
+Version 1.0 | 2026-11-29 | Independent educational skill.
+Install: in Claude enable required code execution/skills capability if available, open Customize > Skills, upload the ZIP containing the single `desi-cinematic-storytelling/` root, enable it, connect and authorize Higgsfield separately. Start new chat and ask to use the skill. Claude Code users may use the skill directory in their supported skills location instead. No API key embedded.
+Try: "Use desi-cinematic-storytelling to create an original 45-second Indian corporate superhero short, 9:16, no dialogue. First give the story, character bible, shot prompts, budget and edit plan. Do not spend credits until I approve. Then use Higgsfield to generate the approved references and pilot shot."
+For a different project replace genre, locale, duration, aspect and audio. To resume supply project manifest and actual asset IDs.
+Source footage is not distributed. This is not Sujal Jaiswar's official skill or endorsed workflow. It generalizes observations from the supplied sample. No source audio analysis, manually verified cut list, or live end-to-end Claude/Higgsfield production test has been performed. Actual model availability, costs and native approvals vary; the skill discovers tools dynamically.
+Docs: https://support.claude.com/en/articles/12512180-use-skills-in-claude ; https://support.claude.com/en/articles/12512198-how-to-create-custom-skills ; https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview
