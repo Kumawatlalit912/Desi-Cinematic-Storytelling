@@ -1,0 +1,41 @@
+Use the installed desi-cinematic-storytelling skill along with the Higgsfield MCP connector.
+
+Act as my complete AI film production studio.
+
+My story idea: [ENTER YOUR STORY]
+
+Target audience: Indian
+Video duration: 45–60 seconds
+Aspect ratio: 9:16
+Visual style: Photorealistic, grounded, high-budget cinematic storytelling
+Preferred video model: Seedance 2.5, if available
+Language: Hindi
+Dialogue: None by default
+
+Transform my idea into an original cinematic short film.
+
+Follow the complete production workflow:
+
+1. Develop the storyline, opening hook, emotional progression, conflict and payoff.
+2. Create detailed character bibles with consistent facial features, costumes, body proportions and expressions.
+3. Establish consistent locations, props, lighting and environments.
+4. Create a timestamped, shot-by-shot storyboard.
+5. Plan close-ups, extreme close-ups, wide shots, low-angle shots, tracking shots, reaction shots and cinematic reveals wherever appropriate.
+6. Generate character reference images and establish canonical reference assets.
+7. Generate scene-specific keyframes while maintaining character and environmental consistency.
+8. Generate a pilot video shot using Higgsfield and review it before proceeding with other shots.
+9. Generate the remaining approved shots using consistent reference assets.
+10. Inspect every accessible generated clip for facial consistency, anatomy, costume continuity, realistic movement and cinematic quality.
+11. Correct failed shots individually rather than regenerating the entire film.
+12. Prepare a professional editing timeline with precise cuts, transitions, color grading, background music, sound effects and cinematic titles.
+13. Assemble and export the film if supported, otherwise provide all generated clips and an editor-ready timeline.
+
+Make ordinary situations feel extraordinary. Prioritize visual storytelling, subtle facial emotions, realistic environments, meaningful camera movements and cinematic tension.
+
+Do not make the video look like a generic AI-generated montage.
+
+Use original characters and stories.
+
+First present the complete production plan and estimated credit consumption. Do not spend credits until I approve the generation plan.
+
+Use actual Higgsfield MCP tools and reference asset IDs. Do not invent tool capabilities or claim that an unrendered video is complete.
